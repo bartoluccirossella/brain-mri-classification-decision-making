@@ -12,5 +12,4 @@ The MRI dataset is omitted from the repository due to file size and can be acces
 - `notebooks/`: Jupyter notebook (`brain_mri_classification_decision_making.ipynb`) containing the analysis and modeling workflow.
 - `src/`: Workflow and optimization files, including the Orange workflow (`progetto esame orange.ows`), decision data (`aidm_exam_decision.xlsx`), and optimization model (`Lingo_otimaldecision.lg4`).
 - `results/`: Output tables, decision summary files (`.xlsx` and `.csv`), confusion matrices, and ROC curve plots.
-- `report/`: Final report (`report.pdf`), workflow figure (`OrangeProgetto.png`), and the report slide presentation (to be added).
-- `labs/`: Presentation covering the laboratories completed during the course (to be added).
+- `report/`: Final report (`report.pdf`), workflow figure (`OrangeProgetto.png`), and the report slide presentation (`slide.pdf`).
